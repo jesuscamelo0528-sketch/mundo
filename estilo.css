@@ -1,0 +1,167 @@
+/* Fondo */
+body{
+    background: linear-gradient(135deg,#001f3f,#004080,#0074D9);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+/* Barra de navegación */
+.navbar{
+    background: rgba(0,0,0,0.8)!important;
+}
+
+.navbar-brand{
+    color: gold !important;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-link{
+    color: white !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: gold !important;
+}
+
+/* Contenedor de tarjetas */
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+/* Tarjetas */
+.card{
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,.4);
+    transition: .4s;
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.05);
+}
+
+.card img{
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-title{
+    color: #004080;
+    font-weight: bold;
+}
+
+.card-text{
+    color: #444;
+}
+
+.btn-primary{
+    background: #0074D9;
+    border: none;
+    border-radius: 30px;
+}
+
+.btn-primary:hover{
+    background: gold;
+    color: black;
+}
+
+/* Carrusel */
+.carousel{
+    width: 90%;
+    margin: 50px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,.5);
+}
+
+.carousel img{
+    height: 500px;
+    object-fit: cover;
+}
+
+.carousel-caption{
+    background: rgba(0,0,0,.6);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* Acordeón */
+.accordion{
+    width: 90%;
+    margin: 50px auto;
+}
+
+.accordion-button{
+    background: #004080;
+    color: white;
+    font-weight: bold;
+}
+
+.accordion-button:not(.collapsed){
+    background: gold;
+    color: black;
+}
+
+.accordion-body{
+    background: white;
+    color: black;
+}
+
+.accordion img{
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Tabla */
+.table{
+    width: 90%;
+    margin: 50px auto;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead{
+    background: #004080;
+    color: white;
+}
+
+.table tbody tr:hover{
+    background: #d9ecff;
+}
+
+/* Pie de página */
+footer{
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+.card-body{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+.contenedor-cards{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card{
+    width: 18rem;
+}
